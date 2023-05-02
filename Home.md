@@ -28,6 +28,8 @@ SpotCheckAI's chatbot is powered by OpenAI's GPT-3 model and can answer question
 
 ## Project Design
 
+SpotCheckAI utilizes Ionic/React for it's frontend framework and Django for its backend. The backend features a one-time passcode (OTP) that can be utilized with any authenticator. The machine learning model is powered by Keras API and Tensorflow. The ChatBot is powered by leveraging OpenAI's API to develop embeddings.
+
 ### Client Side
 
 <img src="https://raw.githubusercontent.com/raleung2/SpotCheckAI/main/documents/images/screenshots/frontend/Home%20Page.png" width="200px" />
