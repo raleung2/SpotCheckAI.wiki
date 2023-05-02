@@ -28,9 +28,6 @@ SpotCheckAI's chatbot is powered by OpenAI's GPT-3 model and can answer question
 
 ## Project Design
 
-
-An overview of how you are going to implement this project goes here
-
 ### Client Side
 
 <img src="https://raw.githubusercontent.com/raleung2/SpotCheckAI/main/documents/images/screenshots/frontend/Home%20Page.png" width="200px" />
