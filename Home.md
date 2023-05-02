@@ -1,6 +1,6 @@
 # SpotCheckAI - Pace University Capstone Project
 
-<img src="https://raw.githubusercontent.com/htmw/2023S-Leung/main/documents/logos/SpotCheckAI%20Logo.png" width="650px" />
+<img src="https://raw.githubusercontent.com/raleung2/2023S-Leung/main/documents/logos/SpotCheckAI%20Logo.png" width="650px" />
 
 ***
 
@@ -10,7 +10,7 @@ SpotCheckAI is a full-stack progressive web application (PWA) that can identify 
 
 SpotCheckAI's chatbot is powered by OpenAI's GPT-3 model and can answer questions regarding the results received or the website.
 
-[View Project Description PDF](https://github.com/htmw/SpotCheckAI/blob/main/documents/Project%20Description.pdf) | <a id="raw-url" href="https://github.com/htmw/SpotCheckAI/blob/main/documents/Project%20Description.docx">Download Project Description as Word Document</a>
+[View Project Description PDF](https://github.com/raleung2/SpotCheckAI/blob/main/documents/Project%20Description.pdf) | <a id="raw-url" href="https://github.com/raleung2/SpotCheckAI/blob/main/documents/Project%20Description.docx">Download Project Description as Word Document</a>
 
 <a id="raw-url" href="https://raleung2-capstone-spotcheckai.web.app/">View SpotCheckAI's Website</a>
 
@@ -20,7 +20,7 @@ SpotCheckAI's chatbot is powered by OpenAI's GPT-3 model and can answer question
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
-    <td align="center" valign="center"><img src="https://raw.githubusercontent.com/htmw/2023S-Leung/main/documents/images/headshot.png" width="250"><br />Rafferty Leung<br />(<a href="mailto:rafferty.leung@pace.edu">rafferty.leung@pace.edu</a>)<br /><a href="https://www.rafferty-leung.com/">https://www.rafferty-leung.com/</a></td>
+    <td align="center" valign="center"><img src="https://raw.githubusercontent.com/raleung2/2023S-Leung/main/documents/images/headshot.png" width="250"><br />Rafferty Leung<br />(<a href="mailto:rafferty.leung@pace.edu">rafferty.leung@pace.edu</a>)<br /><a href="https://www.rafferty-leung.com/">https://www.rafferty-leung.com/</a></td>
   </tr>
 </table>
 
@@ -33,20 +33,20 @@ An overview of how you are going to implement this project goes here
 
 ### Client Side
 
-<img src="https://raw.githubusercontent.com/htmw/2023S-Leung/main/documents/images/screenshots/frontend/Home%20Page.png" width="200px" />
-<img src="https://raw.githubusercontent.com/htmw/2023S-Leung/main/documents/images/screenshots/frontend/Menu.png" width="200px" />
-<img src="https://raw.githubusercontent.com/htmw/2023S-Leung/main/documents/images/screenshots/frontend/Form-1.png" width="200px" />
-<img src="https://raw.githubusercontent.com/htmw/2023S-Leung/main/documents/images/screenshots/frontend/Form-2.png" width="200px" />
-<img src="https://raw.githubusercontent.com/htmw/SpotCheckAI/main/documents/images/screenshots/frontend/Chatbot.png" width="200px" />
+<img src="https://raw.githubusercontent.com/raleung2/2023S-Leung/main/documents/images/screenshots/frontend/Home%20Page.png" width="200px" />
+<img src="https://raw.githubusercontent.com/raleung2/2023S-Leung/main/documents/images/screenshots/frontend/Menu.png" width="200px" />
+<img src="https://raw.githubusercontent.com/raleung2/2023S-Leung/main/documents/images/screenshots/frontend/Form-1.png" width="200px" />
+<img src="https://raw.githubusercontent.com/raleung2/2023S-Leung/main/documents/images/screenshots/frontend/Form-2.png" width="200px" />
+<img src="https://raw.githubusercontent.com/raleung2/SpotCheckAI/main/documents/images/screenshots/frontend/Chatbot.png" width="200px" />
 
 ### Server Side
 
-<img src="https://raw.githubusercontent.com/htmw/2023S-Leung/main/documents/images/screenshots/backend/admin-login.png" width="400px" />
-<img src="https://raw.githubusercontent.com/htmw/2023S-Leung/main/documents/images/screenshots/backend/admin-interface.png" width="400px" />
-<img src="https://raw.githubusercontent.com/htmw/SpotCheckAI/main/documents/images/screenshots/backend/admin-interface-chatbot.png" width="400px" />
-<img src="https://raw.githubusercontent.com/htmw/2023S-Leung/main/documents/images/screenshots/backend/upload-backend.png" width="400px" />
-<img src="https://raw.githubusercontent.com/htmw/2023S-Leung/main/documents/images/screenshots/backend/result-backend.png" width="400px" />
-<img src="https://raw.githubusercontent.com/htmw/SpotCheckAI/main/documents/images/screenshots/backend/chatbot.png" width="400px" />
+<img src="https://raw.githubusercontent.com/raleung2/2023S-Leung/main/documents/images/screenshots/backend/admin-login.png" width="400px" />
+<img src="https://raw.githubusercontent.com/raleung2/2023S-Leung/main/documents/images/screenshots/backend/admin-interface.png" width="400px" />
+<img src="https://raw.githubusercontent.com/raleung2/SpotCheckAI/main/documents/images/screenshots/backend/admin-interface-chatbot.png" width="400px" />
+<img src="https://raw.githubusercontent.com/raleung2/2023S-Leung/main/documents/images/screenshots/backend/upload-backend.png" width="400px" />
+<img src="https://raw.githubusercontent.com/raleung2/2023S-Leung/main/documents/images/screenshots/backend/result-backend.png" width="400px" />
+<img src="https://raw.githubusercontent.com/raleung2/SpotCheckAI/main/documents/images/screenshots/backend/chatbot.png" width="400px" />
 
 ***
 
@@ -105,19 +105,19 @@ An overview of how you are going to implement this project goes here
 
 #### Installation Manual
 
-[View Installation Manual as PDF](https://github.com/htmw/SpotCheckAI/blob/main/documents/Installation%20Manual.pdf) | <a id="raw-url" href="https://github.com/htmw/SpotCheckAI/blob/main/documents/Installation%20Manual.docx">Download Installation Manual as Word Document</a>
+[View Installation Manual as PDF](https://github.com/raleung2/SpotCheckAI/blob/main/documents/Installation%20Manual.pdf) | <a id="raw-url" href="https://github.com/raleung2/SpotCheckAI/blob/main/documents/Installation%20Manual.docx">Download Installation Manual as Word Document</a>
 
 #### User Guide
 
-[View User Guide as PDF](https://github.com/htmw/SpotCheckAI/blob/main/documents/User%20Guide.pdf) | <a id="raw-url" href="https://github.com/htmw/SpotCheckAI/blob/main/documents/User%20Guide.docx">Download User Guide as Word Document</a>
+[View User Guide as PDF](https://github.com/raleung2/SpotCheckAI/blob/main/documents/User%20Guide.pdf) | <a id="raw-url" href="https://github.com/raleung2/SpotCheckAI/blob/main/documents/User%20Guide.docx">Download User Guide as Word Document</a>
 
 #### API Documentation
 
-[View API Documentation as PDF](https://github.com/htmw/SpotCheckAI/blob/main/documents/API%20Guide.pdf) | <a id="raw-url" href="https://github.com/htmw/SpotCheckAI/blob/main/documents/API%20Guide.docx">Download API Documentation as Word Document</a>
+[View API Documentation as PDF](https://github.com/raleung2/SpotCheckAI/blob/main/documents/API%20Guide.pdf) | <a id="raw-url" href="https://github.com/raleung2/SpotCheckAI/blob/main/documents/API%20Guide.docx">Download API Documentation as Word Document</a>
 
 #### SpotCheckAI Technical Paper
 
-[View Technical Paper as PDF](https://github.com/htmw/SpotCheckAI/blob/main/documents/Technical%20Paper.pdf) | <a id="raw-url" href="https://github.com/htmw/SpotCheckAI/blob/main/documents/Technical%20Paper.docx">Download Technical Paper as Word Document</a>
+[View Technical Paper as PDF](https://github.com/raleung2/SpotCheckAI/blob/main/documents/Technical%20Paper.pdf) | <a id="raw-url" href="https://github.com/raleung2/SpotCheckAI/blob/main/documents/Technical%20Paper.docx">Download Technical Paper as Word Document</a>
 
 ***
 
@@ -128,32 +128,32 @@ An overview of how you are going to implement this project goes here
 ### Presentations (Sprint Reviews)
 
 1. [Watch Deliverable 1 Presentation Video](https://youtu.be/qCm0-tPQVZQ) 
-<br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/SpotCheckAI/blob/main/documents/presentations/Sprint%201%20Presentation.pdf)
-<br />1b. <a id="raw-url" href="https://github.com/htmw/SpotCheckAI/blob/main/documents/presentations/Sprint%201%20Presentation.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
+<br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/raleung2/SpotCheckAI/blob/main/documents/presentations/Sprint%201%20Presentation.pdf)
+<br />1b. <a id="raw-url" href="https://github.com/raleung2/SpotCheckAI/blob/main/documents/presentations/Sprint%201%20Presentation.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 <br />1c. [Watch MVP Demo](https://youtu.be/LEKiQF-oiPE)
 
 1. [Watch Deliverable 2 Presentation Video](https://youtu.be/JM8hvel-LOc) 
-<br />1a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/SpotCheckAI/blob/main/documents/presentations/Sprint%202%20Presentation.pdf)
-<br />1b. <a id="raw-url" href="https://github.com/htmw/SpotCheckAI/blob/main/documents/presentations/Sprint%202%20Presentation.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
+<br />1a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/raleung2/SpotCheckAI/blob/main/documents/presentations/Sprint%202%20Presentation.pdf)
+<br />1b. <a id="raw-url" href="https://github.com/raleung2/SpotCheckAI/blob/main/documents/presentations/Sprint%202%20Presentation.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
 <br />1c. [Watch MVP Demo](https://youtu.be/ZlA84M-7EZ8)
 
 
 ### Sprint Burndown Charts and Completed Tasks
 
-[Sprint 1 Burndown Charts](https://github.com/htmw/SpotCheckAI/blob/main/documents/Burndown%20Charts.pdf) | [Sprint 1 Completed Tasks](https://github.com/htmw/SpotCheckAI/blob/main/documents/Completed%20Tasks.pdf)
+[Sprint 1 Burndown Charts](https://github.com/raleung2/SpotCheckAI/blob/main/documents/Burndown%20Charts.pdf) | [Sprint 1 Completed Tasks](https://github.com/raleung2/SpotCheckAI/blob/main/documents/Completed%20Tasks.pdf)
 <br/> 
-[Sprint 2 Burndown Charts](https://github.com/htmw/SpotCheckAI/blob/main/documents/Burndown%20Charts.pdf) | [Sprint 2 Completed Tasks](https://github.com/htmw/SpotCheckAI/blob/main/documents/Completed%20Tasks.pdf)
+[Sprint 2 Burndown Charts](https://github.com/raleung2/SpotCheckAI/blob/main/documents/Burndown%20Charts.pdf) | [Sprint 2 Completed Tasks](https://github.com/raleung2/SpotCheckAI/blob/main/documents/Completed%20Tasks.pdf)
 
 ### Team Working Agreement
 
-[Team Working Agreement as PDF](https://github.com/htmw/SpotCheckAI/blob/main/documents/Team%20Working%20Agreement.pdf) | <a id="raw-url" href="https://github.com/htmw/SpotCheckAI/blob/main/documents/Team%20Working%20Agreement.docx">Download Team Working Agreement as Word Document</a>
+[Team Working Agreement as PDF](https://github.com/raleung2/SpotCheckAI/blob/main/documents/Team%20Working%20Agreement.pdf) | <a id="raw-url" href="https://github.com/raleung2/SpotCheckAI/blob/main/documents/Team%20Working%20Agreement.docx">Download Team Working Agreement as Word Document</a>
 
 
 ***
 
 ### Architecture Diagram
 
-[Conceptual Architecture Diagram](https://github.com/htmw/2023S-Leung/blob/main/documents/images/diagrams/Architecture%20Diagram.jpg) | [Sequence Diagram](https://github.com/htmw/2023S-Leung/blob/main/documents/images/diagrams/User%20Sequence%20Diagram.jpg) | [Use Case Diagram](https://github.com/htmw/SpotCheckAI/blob/main/documents/images/diagrams/Use%20Case%20Diagram.jpg) | [Class Diagram](https://github.com/htmw/SpotCheckAI/blob/main/documents/images/diagrams/Class%20Diagram%20-%20Django%20Models.png) | [Process Flow Diagram](https://github.com/htmw/SpotCheckAI/blob/main/documents/images/diagrams/Process%20Flow%20-%20Chatbot.jpg)
+[Conceptual Architecture Diagram](https://github.com/raleung2/2023S-Leung/blob/main/documents/images/diagrams/Architecture%20Diagram.jpg) | [Sequence Diagram](https://github.com/raleung2/2023S-Leung/blob/main/documents/images/diagrams/User%20Sequence%20Diagram.jpg) | [Use Case Diagram](https://github.com/raleung2/SpotCheckAI/blob/main/documents/images/diagrams/Use%20Case%20Diagram.jpg) | [Class Diagram](https://github.com/raleung2/SpotCheckAI/blob/main/documents/images/diagrams/Class%20Diagram%20-%20Django%20Models.png) | [Process Flow Diagram](https://github.com/raleung2/SpotCheckAI/blob/main/documents/images/diagrams/Process%20Flow%20-%20Chatbot.jpg)
 
 
 ***
@@ -162,18 +162,18 @@ An overview of how you are going to implement this project goes here
 ## Additional Project Artifacts
 
 ### Product Personas
-[Persona 1](https://github.com/htmw/2023S-Leung/blob/main/documents/personas/Persona%201.pptx)
+[Persona 1](https://github.com/raleung2/2023S-Leung/blob/main/documents/personas/Persona%201.pptx)
 <br/>
-[Persona 2](https://github.com/htmw/2023S-Leung/blob/main/documents/personas/Persona%202.pptx)
+[Persona 2](https://github.com/raleung2/2023S-Leung/blob/main/documents/personas/Persona%202.pptx)
 <br/> 
-[Persona 3](https://github.com/htmw/2023S-Leung/blob/main/documents/personas/Persona%203.pptx)
+[Persona 3](https://github.com/raleung2/2023S-Leung/blob/main/documents/personas/Persona%203.pptx)
 
 
 ### User Stories
-[View User Stories Spreadsheet as PDF](https://github.com/htmw/SpotCheckAI/blob/main/documents/User%20Stories.pdf) | <a id="raw-url" href="https://github.com/htmw/SpotCheckAI/blob/main/documents/User%20Stories.xlsx">Download User Stories as Excel Workbook</a>
+[View User Stories Spreadsheet as PDF](https://github.com/raleung2/SpotCheckAI/blob/main/documents/User%20Stories.pdf) | <a id="raw-url" href="https://github.com/raleung2/SpotCheckAI/blob/main/documents/User%20Stories.xlsx">Download User Stories as Excel Workbook</a>
 
 ### Acceptance Criteria
-[View Acceptance Criteria as PDF](https://github.com/htmw/SpotCheckAI/blob/main/documents/Acceptance%20Criteria.pdf) | <a id="raw-url" href="https://github.com/htmw/SpotCheckAI/blob/main/documents/Acceptance%20Criteria.xlsx">Download Acceptance Criteria as Excel Workbook</a>
+[View Acceptance Criteria as PDF](https://github.com/raleung2/SpotCheckAI/blob/main/documents/Acceptance%20Criteria.pdf) | <a id="raw-url" href="https://github.com/raleung2/SpotCheckAI/blob/main/documents/Acceptance%20Criteria.xlsx">Download Acceptance Criteria as Excel Workbook</a>
 
 ### Application Test Cases
-[View Test Cases PDF](https://github.com/htmw/SpotCheckAI/blob/main/documents/Testcases.pdf) | <a id="raw-url" href="https://github.com/htmw/SpotCheckAI/blob/main/documents/Testcases.xlsx">Download Test Cases as Excel Workbook</a>
+[View Test Cases PDF](https://github.com/raleung2/SpotCheckAI/blob/main/documents/Testcases.pdf) | <a id="raw-url" href="https://github.com/raleung2/SpotCheckAI/blob/main/documents/Testcases.xlsx">Download Test Cases as Excel Workbook</a>
