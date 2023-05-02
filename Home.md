@@ -1,6 +1,6 @@
 # SpotCheckAI - Pace University Capstone Project
 
-<img src="https://raw.githubusercontent.com/raleung2/2023S-Leung/main/documents/logos/SpotCheckAI%20Logo.png" width="650px" />
+<img src="https://raw.githubusercontent.com/raleung2/SpotCheckAI/main/documents/logos/SpotCheckAI%20Logo.png" width="650px" />
 
 ***
 
@@ -20,7 +20,7 @@ SpotCheckAI's chatbot is powered by OpenAI's GPT-3 model and can answer question
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
-    <td align="center" valign="center"><img src="https://raw.githubusercontent.com/raleung2/2023S-Leung/main/documents/images/headshot.png" width="250"><br />Rafferty Leung<br />(<a href="mailto:rafferty.leung@pace.edu">rafferty.leung@pace.edu</a>)<br /><a href="https://www.rafferty-leung.com/">https://www.rafferty-leung.com/</a></td>
+    <td align="center" valign="center"><img src="https://raw.githubusercontent.com/raleung2/SpotCheckAI/main/documents/images/headshot.png" width="250"><br />Rafferty Leung<br />(<a href="mailto:rafferty.leung@pace.edu">rafferty.leung@pace.edu</a>)<br /><a href="https://www.rafferty-leung.com/">https://www.rafferty-leung.com/</a></td>
   </tr>
 </table>
 
