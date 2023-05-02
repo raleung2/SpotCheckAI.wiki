@@ -33,19 +33,19 @@ An overview of how you are going to implement this project goes here
 
 ### Client Side
 
-<img src="https://raw.githubusercontent.com/raleung2/2023S-Leung/main/documents/images/screenshots/frontend/Home%20Page.png" width="200px" />
-<img src="https://raw.githubusercontent.com/raleung2/2023S-Leung/main/documents/images/screenshots/frontend/Menu.png" width="200px" />
-<img src="https://raw.githubusercontent.com/raleung2/2023S-Leung/main/documents/images/screenshots/frontend/Form-1.png" width="200px" />
-<img src="https://raw.githubusercontent.com/raleung2/2023S-Leung/main/documents/images/screenshots/frontend/Form-2.png" width="200px" />
+<img src="https://raw.githubusercontent.com/raleung2/SpotCheckAI/main/documents/images/screenshots/frontend/Home%20Page.png" width="200px" />
+<img src="https://raw.githubusercontent.com/raleung2/SpotCheckAI/main/documents/images/screenshots/frontend/Menu.png" width="200px" />
+<img src="https://raw.githubusercontent.com/raleung2/SpotCheckAI/main/documents/images/screenshots/frontend/Form-1.png" width="200px" />
+<img src="https://raw.githubusercontent.com/raleung2/SpotCheckAI/main/documents/images/screenshots/frontend/Form-2.png" width="200px" />
 <img src="https://raw.githubusercontent.com/raleung2/SpotCheckAI/main/documents/images/screenshots/frontend/Chatbot.png" width="200px" />
 
 ### Server Side
 
-<img src="https://raw.githubusercontent.com/raleung2/2023S-Leung/main/documents/images/screenshots/backend/admin-login.png" width="400px" />
-<img src="https://raw.githubusercontent.com/raleung2/2023S-Leung/main/documents/images/screenshots/backend/admin-interface.png" width="400px" />
+<img src="https://raw.githubusercontent.com/raleung2/SpotCheckAI/main/documents/images/screenshots/backend/admin-login.png" width="400px" />
+<img src="https://raw.githubusercontent.com/raleung2/SpotCheckAI/main/documents/images/screenshots/backend/admin-interface.png" width="400px" />
 <img src="https://raw.githubusercontent.com/raleung2/SpotCheckAI/main/documents/images/screenshots/backend/admin-interface-chatbot.png" width="400px" />
-<img src="https://raw.githubusercontent.com/raleung2/2023S-Leung/main/documents/images/screenshots/backend/upload-backend.png" width="400px" />
-<img src="https://raw.githubusercontent.com/raleung2/2023S-Leung/main/documents/images/screenshots/backend/result-backend.png" width="400px" />
+<img src="https://raw.githubusercontent.com/raleung2/SpotCheckAI/main/documents/images/screenshots/backend/upload-backend.png" width="400px" />
+<img src="https://raw.githubusercontent.com/raleung2/SpotCheckAI/main/documents/images/screenshots/backend/result-backend.png" width="400px" />
 <img src="https://raw.githubusercontent.com/raleung2/SpotCheckAI/main/documents/images/screenshots/backend/chatbot.png" width="400px" />
 
 ***
@@ -162,11 +162,11 @@ An overview of how you are going to implement this project goes here
 ## Additional Project Artifacts
 
 ### Product Personas
-[Persona 1](https://github.com/raleung2/2023S-Leung/blob/main/documents/personas/Persona%201.pptx)
+[Persona 1](https://github.com/raleung2/SpotCheckAI/blob/main/documents/personas/Persona%201.pptx)
 <br/>
-[Persona 2](https://github.com/raleung2/2023S-Leung/blob/main/documents/personas/Persona%202.pptx)
+[Persona 2](https://github.com/raleung2/SpotCheckAI/blob/main/documents/personas/Persona%202.pptx)
 <br/> 
-[Persona 3](https://github.com/raleung2/2023S-Leung/blob/main/documents/personas/Persona%203.pptx)
+[Persona 3](https://github.com/raleung2/SpotCheckAI/blob/main/documents/personas/Persona%203.pptx)
 
 
 ### User Stories
